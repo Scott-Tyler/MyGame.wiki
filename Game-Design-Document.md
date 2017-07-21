@@ -1,0 +1,103 @@
+## Table of Contents
+  * [Game Design](#game-design)
+    * [Objective](#objective)
+    * [Gameplay Mechanics](#gameplay-mechanics)
+    * [Level Design](#level-design)
+  * [Technical](#technical)
+    * [Scenes](#scenes)
+    * [Controls/Input](#controlsinput)
+    * [Classes](#classessks)
+  * [MVP Milestones](#mvp-milestones)
+    * [Week 1](#week-1)
+    * [Week 2](#week-2)
+    * [Week 3](#week-3)
+    * [Week 4](#week-4)
+    * [Week 5](#week-5)
+    * [Week 6](#week-6)
+
+---
+
+### Game Design
+
+#### Objective
+Several balls are falling from the sky. Turn your phone left and right to guide them away from the obstacles and into the scoring zone to get the highest score you can.
+
+#### Gameplay Mechanics
+Will use xcodes built in physics engine.
+Balls will be able to bounce and are affected by gravity.
+CoreMotion will be used to control left and right movement.
+
+#### Level Design
+Balls spawn in from top and fall.
+Obstacle zone in middle.
+Points zone in bottom.
+On top left is balls remaining and player score.
+
+[Back to top ^](#)
+
+---
+
+### Technical
+
+#### Scenes
+* Title scene
+* Tutorial scene. (forced to enter first time)
+  * Tutorials are simple levels that each introduce a new mechanic.
+* Game Scene
+
+#### Controls/Input
+Use gyroscopics to move balls left and right.
+Touch  buttons to interact with them (will use MSButtonNode)
+
+#### Classes/SKS
+* Classes
+  * MSButtonNode
+  * Ball
+  * Obstacle
+  * ScoreZone
+
+* SKS
+  * Gamescenes
+    * each level own sks
+  * BallSpawner
+  * Title Screen
+//LevelSel
+
+[Back to top ^](#)
+
+---
+
+### MVP Milestones
+[The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+
+#### Week 1
+_planing your game_. //Full paper Prototype + else. Also time estimates
+* create some simple obstacles and get balls to spawn and bounce around with control.
+* implement gyroscopics to control balls. 
+
+#### Week 2
+_finishing a playable build_ //Create 10 levels. Smooth out gameplay
+* get scoring to work.
+* create a level.
+
+#### Week 3 //Finish MVP + Game center. Potentially Ship. More levels. See week 5
+* implement a target score for level.
+* implement a set number of balls to spawn for level.
+
+#### Week 4 //Maybe Facebook login. Extra features + Obstacles. Polish Polish Polish (sounds, animations, music, settings). Definitely Ship
+* connect to game center API to save scores.
+* implement a level select
+
+#### Week 5 // Update and expand for Demo Day
+_starting the polish_
+* make different balls that can spawn
+  * perhaps powerups can affect balls as well
+* make more levels. goal is 25. 
+
+#### Week 6
+_submitting to the App Store_
+* Deploy app and get it on the App store!!!!
+* Add easter eggs for fun
+* Add more levels
+
+[Back to top ^](#)
