@@ -59,6 +59,7 @@ Touch  buttons to interact with them (will use MSButtonNode)
 * SKS
   * Gamescenes
     * each level own sks
+  * Level select
   * BallSpawner
   * Title Screen
 //LevelSel
@@ -72,13 +73,13 @@ Touch  buttons to interact with them (will use MSButtonNode)
 
 #### Week 1
 _planing your game_. //Full paper Prototype + else. Also time estimates
-* create some simple obstacles and get balls to spawn and bounce around with control.
-* implement gyroscopics to control balls. 
+* create some simple obstacles and get balls to spawn and bounce around with control. (4 hours)
+* implement  and fine tune CoreMotion to control balls. (1 day)
+* make all tutorial scenes and first level. (1 day)
 
 #### Week 2
 _finishing a playable build_ //Create 10 levels. Smooth out gameplay
-* get scoring to work.
-* create a level.
+* get scoring to work, including target score for a level
 
 #### Week 3 //Finish MVP + Game center. Potentially Ship. More levels. See week 5
 * implement a target score for level.
@@ -92,12 +93,13 @@ _finishing a playable build_ //Create 10 levels. Smooth out gameplay
 _starting the polish_
 * make different balls that can spawn
   * perhaps powerups can affect balls as well
-* make more levels. goal is 25. 
+* make more levels. goal is 50. 
 
 #### Week 6
 _submitting to the App Store_
 * Deploy app and get it on the App store!!!!
 * Add easter eggs for fun
 * Add more levels
+* bask in glory of product (1 month, three weeks, four days, 5 hours, and 35 minutes.)
 
 [Back to top ^](#)
