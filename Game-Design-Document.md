@@ -72,28 +72,37 @@ Touch  buttons to interact with them (will use MSButtonNode)
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
-_planing your game_. //Full paper Prototype + else. Also time estimates
+_planing your game_. 
+* construct a full paper Prototype (1 hour)
 * create some simple obstacles and get balls to spawn and bounce around with control. (4 hours)
-* implement  and fine tune CoreMotion to control balls. (1 day)
+* implement and fine tune CoreMotion to control balls. (1 day)
+* fine tune physics for bouncing on obstacles and timing for ball spawning. (4 hours)
 * make all tutorial scenes and first level. (1 day)
 
 #### Week 2
-_finishing a playable build_ //Create 10 levels. Smooth out gameplay
-* get scoring to work, including target score for a level
+_finishing a playable build_ 
+* Create 30 levels. (1 day)
+* Smooth out gameplay (1 day)
+* get scoring to work, including target score for a level (2 hours)
+
 
 #### Week 3 //Finish MVP + Game center. Potentially Ship. More levels. See week 5
-* implement a target score for level.
-* implement a set number of balls to spawn for level.
+* implement sound effects and music (1 day)
+* connect to game center API (1 day)
+* implement powerups to collect during levels. (3 hours)
+* ship first version to app store (goal is Thrusday)
 
 #### Week 4 //Maybe Facebook login. Extra features + Obstacles. Polish Polish Polish (sounds, animations, music, settings). Definitely Ship
-* connect to game center API to save scores.
-* implement a level select
+* possible connect to Facebook login. (1 day)
+* implement a level select. (2 hours)
+* implement variety in obstacles and balls (1 day)
+* ship second version to app store (Goal is by Friday)
 
 #### Week 5 // Update and expand for Demo Day
 _starting the polish_
-* make different balls that can spawn
-  * perhaps powerups can affect balls as well
-* make more levels. goal is 50. 
+* polish game and take in feedback from app store reviews and from all prior user testing
+* make more levels. goal is 100. 
+* have game ready for demo day!
 
 #### Week 6
 _submitting to the App Store_
